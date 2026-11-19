@@ -1,0 +1,131 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 4,
+  "final_space": true,
+  "console_title_template": "{{ .Folder }}",
+  "palette": {
+    "maroon": "#7f0000",
+    "gold": "#ffd900",
+    "surface": "#000000",
+    "ink": "#ffffff",
+    "ink-muted": "#b3a8a8",
+    "success": "#56b4e9",
+    "warning": "#e69f00",
+    "danger": "#ff5c5c"
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "session",
+          "style": "diamond",
+          "leading_diamond": "",
+          "template": " {{ if .SSHSession }} {{ end }}{{ upper .UserName }} ",
+          "foreground": "p:gold",
+          "background": "p:maroon"
+        },
+        {
+          "type": "path",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "options": {
+            "style": "agnoster_short",
+            "max_depth": 3
+          },
+          "template": "  {{ path .Path .Location }} ",
+          "foreground": "p:maroon",
+          "background": "p:gold"
+        },
+        {
+          "type": "git",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "options": {
+            "fetch_status": true,
+            "fetch_upstream_icon": true,
+            "branch_template": "{{ trunc 25 .Branch }}"
+          },
+          "template": " {{ .UpstreamIcon }}{{ .HEAD }}{{ if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}{{ if .Staging.Changed }}  {{ .Staging.String }}{{ end }} ",
+          "foreground": "p:gold",
+          "background": "p:maroon",
+          "foreground_templates": [
+            "{{ if or (.Merge) (.Rebase) (.CherryPick) (.Revert) }}p:danger{{ end }}",
+            "{{ if and (gt .Ahead 0) (gt .Behind 0) }}p:danger{{ end }}",
+            "{{ if or (.Working.Changed) (.Staging.Changed) }}p:ink{{ end }}"
+          ]
+        },
+        {
+          "type": "root",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "template": "  ADMIN ",
+          "foreground": "p:surface",
+          "background": "p:warning"
+        },
+        {
+          "type": "status",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "template": "  ERR {{ .Code }} ",
+          "foreground": "p:surface",
+          "background": "p:danger"
+        }
+      ]
+    },
+    {
+      "type": "rprompt",
+      "segments": [
+        {
+          "type": "executiontime",
+          "style": "plain",
+          "options": {
+            "threshold": 2000,
+            "style": "austin"
+          },
+          "template": " {{ .FormattedMs }} ",
+          "foreground": "p:ink-muted",
+          "background": "transparent"
+        },
+        {
+          "type": "time",
+          "style": "plain",
+          "template": "{{ .CurrentDate | date \"15:04\" }}",
+          "foreground": "p:ink-muted",
+          "background": "transparent"
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "template": "❯",
+          "foreground": "p:gold",
+          "background": "transparent",
+          "foreground_templates": [
+            "{{ if gt .Code 0 }}p:danger{{ end }}"
+          ]
+        }
+      ]
+    }
+  ],
+  "transient_prompt": {
+    "template": "<p:ink-muted>{{ .Folder }}</> ❯ ",
+    "foreground": "p:gold",
+    "background": "transparent",
+    "foreground_templates": [
+      "{{ if gt .Code 0 }}p:danger{{ end }}"
+    ]
+  },
+  "secondary_prompt": {
+    "template": "❯❯ ",
+    "foreground": "p:gold",
+    "background": "transparent"
+  }
+}
