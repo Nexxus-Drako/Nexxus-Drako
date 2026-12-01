@@ -4,26 +4,44 @@ Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades
 
 I build worlds, games, art, and music with a strong love for weird ideas, tactile design, and storytelling that feels lived in.
 
-- ❓ Informational: This user is plural, which means they have multiple persons or identities within the same body. Any words or code contributed are representative of the individual alter and not the system as a whole.
-- 💼 Founder and Creative Director of [Nexxus Drako Multimedia](https://github.com/NexxusDrakoMultimedia), self-employed since March 2017
+### About me
+
+- **Pronouns:** she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
+- **Plural:** This user is plural, which means they have multiple persons or identities within the same body. Any words or code contributed are representative of the individual alter and not the system as a whole.
+- **Heads up:** If this account stops being active, it is likely because we have had a schizophrenic episode, a PTSD or AuDHD episode, lost our 2FA keys, or any combination of the three
+
+### Work
+
+- **Founder and Creative Director** of [Nexxus Drako Multimedia](https://github.com/NexxusDrakoMultimedia), self-employed since March 2017
   - Part brand, part archive, part game studio, part creative playground: music, games, video, and grafx. Queer-run and queer-made.
-- 🌐 Website: [nexxusdrako.au](https://nexxusdrako.au/)
-- 🎓 Certificate III in Information Technology (Networking), TAFE NSW Albury, 2019
-- 🔭 Currently working on music as Itavrnai Protocol, the Itavran Union geofiction, board games, and video games
-- 🌱 Currently learning graphic design, networking, and local and cloud AI as a hobby
-- 💬 Ask about video game modding, music, worldbuilding, or creative systems
-- 📫 Contact: nexxus@nexxusdrako.au / +61 411 434 959
-- 😄 Pronouns: she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
-- 🎲 Hobbies: STEM, music, gaming, sports, and fitness
-- ⚾ Favourite teams: Brisbane Lions, Brisbane Broncos, Queensland Maroons, McLaren F1, and Manchester United
-- ⚡ Fun fact 1: Was a district orienteering champion in Year 6
-- ⚡ Fun fact 2: Received a credit on a UNSW Year 6 computing exam
-- ⚡ Fun fact 3: Former volunteer for both the Albury Greens and the LGBTI Legal Service Queensland
-- ⚡ Fun fact 4: Enjoys playing tabletop games like D&D, Magic, 7 Wonders, and Coup
-- ⚡ Fun fact 5: Ham radio licensed under VK4PKD, plus VK4UWU for Pride Radio Group and the League of Furry Amateur Radio
-- ⚡ Fun fact 6: Nominated Business and Technology Student of the Year at TAFE NSW Albury in 2019, sharing the honour with three others
-- ⚡ Fun fact 7: Was a Blue House Captain in Year 6 in a three-way tie for two spots
-- ⚠️ Warning: If this account stops being active, it is likely because we have had a schizophrenic episode, a PTSD or AuDHD episode, lost our 2FA keys, or any combination of the three
+- **Currently working on:** music as Itavrnai Protocol, the Itavran Union geofiction, board games, and video games
+- **Ask me about:** video game modding, music, worldbuilding, or creative systems
+
+### Learning
+
+- **Qualification:** Certificate III in Information Technology (Networking), TAFE NSW Albury, 2019
+- **Currently learning:** graphic design, networking, and local and cloud AI as a hobby
+
+### Contact
+
+- **Website:** [nexxusdrako.au](https://nexxusdrako.au/)
+- **Email:** nexxus@nexxusdrako.au
+- **Phone:** +61 411 434 959
+
+### Outside of work
+
+- **Hobbies:** STEM, music, gaming, sports, and fitness
+- **Favourite teams:** Brisbane Lions, Brisbane Broncos, Queensland Maroons, McLaren F1, and Manchester United
+
+### Fun facts
+
+1. Was a district orienteering champion in Year 6
+2. Received a credit on a UNSW Year 6 computing exam
+3. Former volunteer for both the Albury Greens and the LGBTI Legal Service Queensland
+4. Enjoys playing tabletop games like D&D, Magic, 7 Wonders, and Coup
+5. Ham radio licensed under VK4PKD, plus VK4UWU for Pride Radio Group and the League of Furry Amateur Radio
+6. Nominated Business and Technology Student of the Year at TAFE NSW Albury in 2019, sharing the honour with three others
+7. Was a Blue House Captain in Year 6 in a three-way tie for two spots
 
 ### Projects developed
 
