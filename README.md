@@ -1,18 +1,19 @@
-## Ohayo~ 👋
+## Ohayo~ 👋 I'm Pyra Drake
 
-Autistic sapphic furry, plural demigirl, VTuber, and creative jack of all trades from Brisbane, working as a musician, worldbuilder, game developer, and graphic designer.
+Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane, working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer.
 
 I build worlds, games, art, and music with a strong love for weird ideas, tactile design, and storytelling that feels lived in.
 
 - ❓ Informational: This user is plural, which means they have multiple persons or identities within the same body. Any words or code contributed are representative of the individual alter and not the system as a whole.
 - 💼 Founder and Creative Director of [Nexxus Drako Multimedia](https://github.com/NexxusDrakoMultimedia) · Self-employed since March 2017
+  - Part brand, part archive, part game studio, part creative playground: music, games, video, and grafx. Queer-run and queer-made.
 - 🌐 Website: [nexxusdrako.au](https://nexxusdrako.au/)
-- 🎓 Certificate III in Information Technology (Networking), TAFE NSW Albury
-- 🔭 Currently working on music, geofiction, and games
+- 🎓 Certificate III in Information Technology (Networking), TAFE NSW Albury, 2019
+- 🔭 Currently working on music as Itavrnai Protocol, the Itavran Union geofiction, board games, and video games
 - 🌱 Currently learning graphic design, networking, and local and cloud AI as a hobby
 - 💬 Ask about video game modding, music, worldbuilding, or creative systems
-- 📫 Contact: nexxus@nexxusdrako.au / +61 411 919 793
-- 😄 Pronouns: she/they
+- 📫 Contact: nexxus@nexxusdrako.au / +61 411 434 959
+- 😄 Pronouns: she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
 - 🎲 Hobbies: STEM, music, gaming, sports, and fitness
 - ⚾ Favourite teams: Brisbane Lions, Brisbane Broncos, Queensland Maroons, McLaren F1, and Manchester United
 - ⚡ Fun fact 1: Was a district orienteering champion in Year 6
@@ -26,13 +27,36 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 
 ### Projects developed
 
-- [Kitsu's Destiny](https://store.steampowered.com/app/1589290/Kitsus_Destiny/) · incremental and legacy RPG on Steam
+#### Video games
+
+- [Kitsu's Destiny](https://store.steampowered.com/app/1589290/Kitsus_Destiny/) · incremental and legacy RPG made in RPG Maker MZ, on Steam and itch.io · over 1,500 units sold (DLC included) since late 2022
+- [The Last Combustion of the Petrol Engine](https://lc.nexxusdrako.au) · racing team sim set in a post-petrol world, playable in the browser (work in progress)
+- [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess) · dragon-flavoured, UCI-compatible chess engine written in Rust (early alpha)
+
+#### Board and card games
+
+- [King and Ace Cricket](https://github.com/NexxusDrakoMultimedia/king-ace-cricket) · card game with a [web app](https://kac.nexxusdrako.au)
+- [Cunning](https://github.com/NexxusDrakoMultimedia/Cunning-Game) · trick-taking game where you play your highest card face down
+- [Conquest Metagame](https://github.com/NexxusDrakoMultimedia/Conquest-Metagame) · conquer territories by winning randomly chosen board games
+
+#### Mods, translations, and reverse engineering
+
 - [Motorsport Manager Revamped](https://www.nexusmods.com/motorsportmanager/mods/9) · gameplay overhaul mod
 - [LMAST Realism Mod](https://github.com/NexxusDrakoMultimedia/LMAST-Realism) · texture and realism mod for PCSX2
 - [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse) · reverse engineering, docs, and tools
 - [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod) · bugfix and difficulty mod for Let's Make a Soccer Team!
 - [VPF-Reverse](https://github.com/NexxusDrakoMultimedia/VPF-Reverse) · reverse engineering and technical documentation for Virtua Pro Football
+- [SakaTsuku Tokudaigou 2 English](https://github.com/NexxusDrakoMultimedia/SakaTsukuTokudaigou2-EN) · English translation for the Dreamcast game (beta)
+
+#### Music, design, and archives
+
+- [Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/) · music project (formerly Extrasolar Detonation, 2018), with the albums *Genesys* and *Wyrm*
+- [Design system](https://github.com/NexxusDrakoMultimedia/design-system) · Nexxus Drako Multimedia colours, type, logos, icons, and stream overlays in maroon and gold
 - [Nexxus Drako Archival Project](https://nexxusdrakoarchive.itch.io/) · preservation of older releases
+
+### Find me elsewhere
+
+[Twitch](https://www.twitch.tv/nexxus_drako) · [YouTube](https://www.youtube.com/@NexxusDrako) · [Discord](https://discord.gg/ek64RstbSX) · [Bluesky](https://bsky.app/profile/nexxusdrako.au) · [Instagram](https://www.instagram.com/thenexxusdrako/) · [LinkedIn](https://www.linkedin.com/in/pyra-drake/) · [itch.io](https://nexxus-drako.itch.io/) · [Bandcamp](https://itavrnaiprotocol.bandcamp.com/) · [Ko-fi](https://ko-fi.com/nexxusdrako)
 
 ### Former accounts
 
