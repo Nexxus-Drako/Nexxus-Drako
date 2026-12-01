@@ -101,19 +101,11 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 
 ### Acknowledgement of Country
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Australian_Aboriginal_Flag.svg" alt="Australian Aboriginal flag" height="48">
-
 Made on stolen Jagera and Turrbal land. Sovereignty never ceded. Always was, always will be Aboriginal land.
-
-<sub>Australian Aboriginal flag designed by [Harold Thomas](https://en.wikipedia.org/wiki/Harold_Thomas). Vector by Trisreed via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Australian_Aboriginal_Flag.svg), copyrighted free use.</sub>
 
 ### Queer by design
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Intersex-inclusive_pride_flag.svg" alt="Intersex-Inclusive Progress Pride flag" height="48">
-
 Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex, asexual, aromantic, bi, pan, lesbian, gay and every other queer voice is welcome here, and actively backed. Not tolerated, backed. Transphobia, intersexphobia, homophobia, biphobia, acephobia and any other bigotry get you removed, no warnings and no debate. Trans rights are human rights.
-
-<sub>Intersex-Inclusive Progress Pride flag designed by [Valentino Vecchietti](https://en.wikipedia.org/wiki/Valentino_Vecchietti). Vector by Nikki via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intersex-inclusive_pride_flag.svg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).</sub>
 
 ---
 
