@@ -1,6 +1,6 @@
 ## Ohayo~ 👋 I'm Pyra Drake
 
-Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane, working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer.
+Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades based in Brisbane, working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer.
 
 I build worlds, games, art, and music with a strong love for weird ideas, tactile design, and storytelling that feels lived in.
 
