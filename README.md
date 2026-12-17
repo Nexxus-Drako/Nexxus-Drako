@@ -7,7 +7,7 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 ### About me
 
 - **Pronouns:** she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
-- **Plural:** This user is plural, which means they have multiple persons or identities within the same body. Any words or code contributed are representative of the individual alter and not the system as a whole.
+- **Plural:** This user is plural, which means they have multiple persons or identities within the same body. Any words or code contributed are representative of the individual alter and not the system as a whole. Meet the [Itavrnai System](https://nexxusdrako.au/about/system/).
 - **Heads up:** If this account stops being active, it is likely because we have had a schizophrenic episode, a PTSD or AuDHD episode, lost our 2FA keys, or any combination of the three
 
 ### Work
@@ -24,9 +24,10 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 
 ### Contact
 
-- **Website:** [nexxusdrako.au](https://nexxusdrako.au/)
+- **Website:** [nexxusdrako.au](https://nexxusdrako.au/) ([games](https://nexxusdrako.au/games/), [board games](https://nexxusdrako.au/board-games/), [music licensing](https://nexxusdrako.au/music-licensing/), [archive](https://nexxusdrako.au/archive/))
 - **Email:** nexxus@nexxusdrako.au
 - **Phone:** +61 411 434 959
+- **PGP key:** [pgp-key.txt](https://nexxusdrako.au/pgp-key.txt), fingerprint `5F2C AD20 3379 D094 0136 CD81 C2FC 98FE 0447 AC30`
 
 ### Outside of work
 
@@ -48,8 +49,12 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 #### Video games
 
 - [Kitsu's Destiny](https://store.steampowered.com/app/1589290/Kitsus_Destiny/): incremental and legacy RPG made in RPG Maker MZ, on Steam and itch.io, with over 1,500 units sold (DLC included) since late 2022
-- [The Last Combustion of the Petrol Engine](https://lc.nexxusdrako.au): racing team sim set in a post-petrol world, playable in the browser (work in progress)
-- [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess): dragon-flavoured, UCI-compatible chess engine written in Rust (early alpha)
+- [The Last Combustion of the Petrol Engine](https://lc.nexxusdrako.au): racing team sim set in a post-petrol world, playable in the browser. Version 0.3 adds story, fog of war, and a six-round calendar from Tasmania to Healesville (work in progress)
+
+#### Software and tools
+
+- [AI IDE](https://github.com/NexxusDrakoMultimedia/AI-IDE): multi-session workspace for Claude Code in the browser. Run many chats side by side and see which ones are waiting on you. Version 0.3.0 ships as single-file builds for Linux and Windows, under GPL-3.0
+- [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess): dragon-flavoured, UCI-compatible chess engine written in Rust. Version 0.4.0 is the first with a neural evaluation, trained on 100 million positions from its own games
 
 #### Board and card games
 
@@ -61,8 +66,8 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 
 - [Motorsport Manager Revamped](https://www.nexusmods.com/motorsportmanager/mods/9): gameplay overhaul mod
 - [LMAST Realism Mod](https://github.com/NexxusDrakoMultimedia/LMAST-Realism): texture and realism mod for PCSX2
-- [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse): reverse engineering, docs, and tools
-- [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod): bugfix and difficulty mod for Let's Make a Soccer Team!
+- [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse): reverse engineering, docs, and tools, with docs at [lmaster.nexxusdrako.au](https://lmaster.nexxusdrako.au/)
+- [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod): fix-and-restore mod for Let's Make a Soccer Team! on PS2 (European and Japanese releases). Version 0.9.0 comes in four editions: Lite, Classic, Full, and Max
 - [VPF-Reverse](https://github.com/NexxusDrakoMultimedia/VPF-Reverse): reverse engineering and technical documentation for Virtua Pro Football
 - [SakaTsuku Tokudaigou 2 English](https://github.com/NexxusDrakoMultimedia/SakaTsukuTokudaigou2-EN): English translation for the Dreamcast game (beta)
 
@@ -78,10 +83,11 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 - [YouTube](https://www.youtube.com/@NexxusDrako)
 - [Discord](https://discord.gg/ek64RstbSX)
 - [Bluesky](https://bsky.app/profile/nexxusdrako.au)
+- [X](https://x.com/NexxusDrako)
 - [Instagram](https://www.instagram.com/thenexxusdrako/)
-- [LinkedIn](https://www.linkedin.com/in/pyra-drake/)
+- [LinkedIn](https://www.linkedin.com/in/pyra-drake/) (and the [Nexxus Drako Multimedia company page](https://www.linkedin.com/company/nexxus-drako-multimedia))
 - [itch.io](https://nexxus-drako.itch.io/)
-- [Bandcamp](https://itavrnaiprotocol.bandcamp.com/)
+- [Bandcamp](https://itavrnaiprotocol.bandcamp.com/), [Spotify](https://open.spotify.com/artist/7zsyDysPDKvaDleMtXnQ9w), and [Apple Music](https://music.apple.com/au/artist/itavrnai-protocol/1859056554)
 - [Ko-fi](https://ko-fi.com/nexxusdrako)
 
 ### Former accounts
