@@ -68,7 +68,6 @@ I build worlds, games, art, and music with a strong love for weird ideas, tactil
 - [LMAST Realism Mod](https://github.com/NexxusDrakoMultimedia/LMAST-Realism): texture and realism mod for PCSX2
 - [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse): reverse engineering, docs, and tools, with docs at [lmaster.nexxusdrako.au](https://lmaster.nexxusdrako.au/)
 - [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod): fix-and-restore mod for Let's Make a Soccer Team! on PS2 (European and Japanese releases). Version 0.9.0 comes in four editions: Lite, Classic, Full, and Max
-- [VPF-Reverse](https://github.com/NexxusDrakoMultimedia/VPF-Reverse): reverse engineering and technical documentation for Virtua Pro Football
 - [SakaTsuku Tokudaigou 2 English](https://github.com/NexxusDrakoMultimedia/SakaTsukuTokudaigou2-EN): English translation for the Dreamcast game (beta)
 
 #### Music, design, and archives
